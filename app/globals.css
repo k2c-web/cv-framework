@@ -62,6 +62,9 @@ body {
 }
 
 @media print {
+  @page {
+    size: A4;
+  }
   :root {
     --accent: #5a7faf;
   }

@@ -3,7 +3,7 @@
 		"company": "NG Travel - Jet tours",
 		"role": "Senior Frontend Engineer",
 		"period": "Depuis 06/2026",
-		"intro": "Ingénieur front-end senior sur la migration du site Jet tours (recherche, résultats, fiche produit, home) vers une stack Next.js/React avec un design system interne partagé entre les marques du groupe.",
+		"intro": "Ingénieur front-end senior au sein de l'équipe de migration du site Jet tours : recherche, résultats, fiche produit, pages éditoriales et home, avec un design system interne partagé entre les marques du groupe.",
 		"stack": [
 			"Next.js 16",
 			"React 19",
@@ -12,17 +12,19 @@
 			"Tailwind CSS v4",
 			"Radix/Base UI",
 			"Vitest",
+			"Playwright",
 			"Storybook",
 			"next-intl",
-			"Biome"
+			"Biome",
+			"Claude Code"
 		],
 		"bullets": [
-			"Refonte des filtres de recherche et suppression des scintillements via TanStack Query",
-			"Conception du sélecteur de ville de départ (dropdown desktop, sheet mobile) pour le widget de réservation",
-			"Développement du formulaire de devis sur mesure (React Hook Form) et cadrage des API backend",
-			"Optimisation des performances, des appels BFF et de la stratégie de cache avec cache et unstable_cache",
-			"Chantiers a11y et i18n : navigation clavier, gestion des fuseaux horaires et traductions d'erreurs",
-			"Évolutions du design system : création de composants, migration Tailwind v4 et refactor responsive"
+			"Conception du rendu serveur de la liste produits (préchargement React Query + hydratation) : les pages exposent des liens produit indexables, et le LCP de la recherche gagne 3,1 s sur mobile.",
+			"Mise en place d'un cache serveur partagé entre visiteurs pour les appels BFF (unstable_cache + cache React) : les 8 appels systématiques par visite disparaissent en visite répétée, et le temps de réponse passe de 560 ms à 30–60 ms.",
+			"Refonte de l'expérience de filtres et de tri : skeleton limité au premier chargement, panneau désactivé pendant les requêtes, chips et filtres populaires, avec une seule requête par action.",
+			"Ajout d'un carousel d'images sur les cartes produit, pensé pour les longues listes : priorisation du LCP, montage différé et content-visibility, et 71 Ko de JavaScript en moins sur la home.",
+			"Participation à la construction des pages éditoriales pilotées par le BFF (home, destinations, concepts, campagnes) et des composants du design system qui les accompagnent, avec stories et tests.",
+			"Mise en place du tracking GTM et du consentement Didomi : page_ready de 46 clés sur toutes les pages, et contexte session/utilisateur/site transmis au tunnel de réservation."
 		]
 	},
 	{
