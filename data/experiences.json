@@ -88,13 +88,13 @@
 			"REST APIs"
 		],
 		"bullets": [
-			"Participation à la migration de Jet tours vers Next.js 16 et React 19 avec le design system interne",
-			"Refonte des filtres de recherche et suppression des scintillements via TanStack Query (placeholderData)",
-			"Conception du sélecteur de ville de départ (dropdown desktop, sheet mobile) pour le widget de réservation",
-			"Développement du formulaire de devis sur mesure (React Hook Form) et cadrage des API backend",
-			"Optimisation du LCP, des appels BFF et de la stratégie de cache sur la fiche produit",
-			"Chantiers a11y et i18n : navigation clavier, gestion des fuseaux horaires et traductions d'erreurs",
-			"Évolutions du design system : création de composants, migration Tailwind v4 et refactor responsive"
+			"Participation à la migration des sites Rolex et Tudor vers React (architecture, design system, conventions)",
+			"Référent React sur la partie Tudor avec maintenance, évolutions et garantie de la qualité UI",
+			"Création de la transition entre les pages de l'app Tudor (navigation fluide, animations, continuité visuelle)",
+			"Accessibilité : navigation clavier, gestion du focus, skip links, amélioration de la structure HTML",
+			"Développement des sections Newsroom et Tudor Mag, en collaboration directe avec l'agence de contenu",
+			"Refonte du Store Locator puis portage sur rolex.com avec synchro carte / liste, géolocalisation et filtres",
+			"Optimisation des performances via lazy-loading, mémoïsation et découpage"
 		]
 	},
 	{
