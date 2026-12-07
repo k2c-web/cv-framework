@@ -19,25 +19,25 @@
 			"Claude Code"
 		],
 		"bullets": [
-			"Conception du rendu serveur de la liste produits (préchargement React Query + hydratation) : les pages exposent des liens produit indexables, et le LCP de la recherche gagne 3,1 s sur mobile.",
-			"Mise en place d'un cache serveur partagé entre visiteurs pour les appels BFF (unstable_cache + cache React) : les 8 appels systématiques par visite disparaissent en visite répétée, et le temps de réponse passe de 560 ms à 30–60 ms.",
-			"Refonte de l'expérience de filtres et de tri : skeleton limité au premier chargement, panneau désactivé pendant les requêtes, chips et filtres populaires, avec une seule requête par action.",
-			"Ajout d'un carousel d'images sur les cartes produit, pensé pour les longues listes : priorisation du LCP, montage différé et content-visibility, et 71 Ko de JavaScript en moins sur la home.",
-			"Participation à la construction des pages éditoriales pilotées par le BFF (home, destinations, concepts, campagnes) et des composants du design system qui les accompagnent, avec stories et tests.",
-			"Mise en place du tracking GTM et du consentement Didomi : page_ready de 46 clés sur toutes les pages, et contexte session/utilisateur/site transmis au tunnel de réservation."
+			"Rendu serveur de la liste produits (préchargement React Query + hydratation) : liens indexables dans le HTML et LCP de la recherche réduit de 3,1 s sur mobile.",
+			"Cache serveur partagé entre visiteurs pour les appels BFF (unstable_cache + cache React) : 8 appels par visite → 0 en visite répétée, réponse ramenée de 560 ms à 30–60 ms.",
+			"Refonte des filtres et du tri : skeleton au premier chargement seulement, panneau désactivé pendant les requêtes, chips et filtres populaires, une seule requête par action.",
+			"Carousel d'images sur les cartes produit, pensé pour les longues listes : LCP priorisé, montage différé et content-visibility, pour 71 Ko de JavaScript en moins sur la home.",
+			"Pages éditoriales pilotées par le BFF (home, destinations, concepts, campagnes) et composants du design system associés, avec stories et tests.",
+			"Tracking GTM et consentement Didomi : page_ready de 46 clés sur toutes les pages, contexte session/utilisateur/site transmis au tunnel de réservation."
 		]
 	},
 	{
 		"company": "Collaboration Betters The World",
 		"role": "Senior Frontend Engineer",
 		"period": "02/2023 - 04/2026",
-		"intro": "Consultant front-end senior dans le cadre de missions sur le long terme. Intervenant comme pivot technique dans des équipes en agile (collaboration dev, produit, design) , focus sur les parcours critiques, la performance, le seo et l'accessibilité",
+		"intro": "Consultant front-end senior pour des missions au long cours. Pivot technique d'équipes agiles (dev, produit, design), avec un focus sur les parcours critiques, la performance, le SEO et l'accessibilité.",
 		"stack": [
 			"React 18",
 			"Next.js 13 → 16",
 			"TypeScript",
 			"React Query",
-			"TailwindCSS",
+			"Tailwind CSS",
 			"Jest",
 			"RTL",
 			"Prismic",
@@ -47,12 +47,12 @@
 		"missions": [
 			{
 				"company": "FDJ United",
-				"intro": "En renfort pour la sortie de 2 nouveaux jeux, avec le rôle de referent dès le départ du dev le plus ancien, d'une des 2 features team en charge de l'application web principale.",
+				"intro": "En renfort pour la sortie de deux nouveaux jeux, référent d'une des deux feature teams en charge de l'application web principale à la suite du départ du développeur le plus ancien.",
 				"bullets": [
 					"Architecture et développement de fonctionnalités critiques pour le lancement de nouveaux jeux.",
 					"Conception d'une playlist vidéo modulaire optimisée (HLS/YouTube) avec stratégie de prefetch.",
 					"Refonte du parcours Favoris : création de composants UI réutilisables et gestion multi-APIs.",
-					"Amélioration de la robustesse et des Core Web Vitals : correction des problèmes d'hydratation Next.js, remise en SSR de composants critiques et réduction du CLS",
+					"Amélioration de la robustesse et des Core Web Vitals : correction des problèmes d'hydratation Next.js, remise en SSR de composants critiques et réduction du CLS.",
 					"Mise en conformité accessibilité (ARIA, navigation clavier, skip links)."
 				]
 			},
@@ -60,17 +60,17 @@
 				"company": "Ekwateur",
 				"intro": "En binôme avec un second développeur à distance, avec un rôle central dans la coordination PO / design / marketing / SEO, afin d'améliorer l'acquisition, la performance et la cohérence globale du site.",
 				"bullets": [
-					"Participation à la refonte du blog en Next.js, avec intégration des contributions Prismic via graphQuery",
-					"Migration vers App Router et redécoupage en composants client/server pour réduire le poid du bundle.",
-					"Création de la section Auteurs de la double navigation Particuliers / Professionnels et de la section B2B",
-					"SEO avancée : canonical, structured data (schema.org), sitemap dynamique, robots.txt, optimisation du maillage interne et du budget de crawl",
-					"Optimisation des performances via réduction du bundle et audits Lighthouse"
+					"Participation à la refonte du blog en Next.js, avec intégration des contributions Prismic via graphQuery.",
+					"Migration vers App Router et redécoupage en composants client/server pour réduire le poids du bundle.",
+					"Création de la section Auteurs, de la double navigation Particuliers / Professionnels et de la section B2B.",
+					"SEO avancée : canonical, structured data (schema.org), sitemap dynamique, robots.txt, optimisation du maillage interne et du budget de crawl.",
+					"Optimisation des performances via réduction du bundle et audits Lighthouse."
 				]
 			},
 			{
-				"company": "Projets Internes",
+				"company": "Projets internes",
 				"bullets": [
-					"Questionnaire interactif pour le DevFest 2022 : React Hook Form  et synchronisation API.",
+					"Questionnaire interactif pour le DevFest 2022 : React Hook Form et synchronisation API.",
 					"App d'entraînement aux entretiens (POC) assisté par IA : questions et évaluation automatisées."
 				]
 			}
@@ -80,7 +80,7 @@
 		"company": "MatchBox",
 		"role": "Frontend Engineer",
 		"period": "04/2019 - 01/2023",
-		"intro": "Dans un pôle uniquement front-end, en charge de la maintenance et de l'évolution des web apps Rolex & Tudor, avec exigences premium en matières de performance, UI et stabilité.",
+		"intro": "Au sein d'un pôle 100 % front-end : maintenance et évolution des web apps Rolex & Tudor, avec de fortes exigences de performance, d'UI et de stabilité.",
 		"stack": [
 			"React 15 → 17",
 			"JavaScript (ES2015+)",
@@ -90,20 +90,20 @@
 			"REST APIs"
 		],
 		"bullets": [
-			"Participation à la migration des sites Rolex et Tudor vers React (architecture, design system, conventions)",
-			"Référent React sur la partie Tudor avec maintenance, évolutions et garantie de la qualité UI",
-			"Création de la transition entre les pages de l'app Tudor (navigation fluide, animations, continuité visuelle)",
-			"Accessibilité : navigation clavier, gestion du focus, skip links, amélioration de la structure HTML",
-			"Développement des sections Newsroom et Tudor Mag, en collaboration directe avec l'agence de contenu",
-			"Refonte du Store Locator puis portage sur rolex.com avec synchro carte / liste, géolocalisation et filtres",
-			"Optimisation des performances via lazy-loading, mémoïsation et découpage"
+			"Participation à la migration des sites Rolex et Tudor vers React (architecture, design system, conventions).",
+			"Référent React sur Tudor : maintenance, évolutions et garantie de la qualité UI.",
+			"Création de la transition entre les pages de l'app Tudor (navigation fluide, animations, continuité visuelle).",
+			"Accessibilité : navigation clavier, gestion du focus, skip links, amélioration de la structure HTML.",
+			"Développement des sections Newsroom et Tudor Mag, en collaboration directe avec l'agence de contenu.",
+			"Refonte du Store Locator puis portage sur rolex.com avec synchro carte / liste, géolocalisation et filtres.",
+			"Optimisation des performances via lazy-loading, mémoïsation et découpage."
 		]
 	},
 	{
 		"company": "SeLoger",
 		"role": "Frontend Engineer",
 		"period": "01/2018 - 04/2019",
-		"intro": "Au sein de la feature team Coaching, en charge des outils d’accompagnement autour de la recherche immobilière. Collaboration avec PO, design et backend en Agile (sprints de 2 semaines).",
+		"intro": "Au sein de la feature team Coaching, en charge des outils d’accompagnement autour de la recherche immobilière. Collaboration avec PO, design et back-end en mode agile (sprints de 2 semaines).",
 		"stack": [
 			"Vue.js 2",
 			"React 15/16",

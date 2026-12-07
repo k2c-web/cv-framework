@@ -13,7 +13,7 @@ export const Experience = ({ exp }: { exp: ExperienceProps }) => (
       period={exp.period}
     />
     {"intro" in exp && <Paragraph className="mt-2">{exp.intro}</Paragraph>}
-    {exp.bullets && <Liste items={exp.bullets} className="mt-3" />}
+    {exp.bullets && <Liste items={exp.bullets} className="mt-2" />}
     {exp.missions && (
       <div className="space-y-4 mt-3">
         {exp.missions.map((mission) => (

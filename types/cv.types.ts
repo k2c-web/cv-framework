@@ -23,11 +23,17 @@ interface ExperienceBase {
   period: string;
   intro?: string;
   stack?: string[];
+  bullets?: string[];
+}
+
+export interface Mission {
+  company: string;
+  intro?: string;
   bullets: string[];
 }
 
 export interface Experience extends ExperienceBase {
-  missions?: ExperienceBase[];
+  missions?: Mission[];
 }
 
 

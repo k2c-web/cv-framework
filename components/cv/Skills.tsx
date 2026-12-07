@@ -4,10 +4,11 @@ import { Title } from "../ui/Title";
 export const Skills = ({ skills }: { skills: SkillsProps }) => (
   <section>
     <Title>Compétences clés</Title>
-    <div className="mt-3 space-y-4 font-mono tracking-tight">
+    <div className="mt-3 space-y-2 text-sm text-gray-700">
       {Object.entries(skills).map(([category, items]) => (
         <p key={category}>
-          <span className="font-bold">{category} :</span> {items.join(", ")}
+          <span className="font-semibold text-gray-900">{category} :</span>{" "}
+          {items.join(", ")}
         </p>
       ))}
     </div>

@@ -1,16 +1,20 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Instrument_Sans, Instrument_Serif } from "next/font/google";
 import Providers from "./providers";
 
-const geistSans = Geist({
-	variable: "--font-geist-sans",
+const instrumentSans = Instrument_Sans({
+	variable: "--font-instrument-sans",
+	weight: ["400", "500", "600", "700"],
 	subsets: ["latin"],
+	display: "swap",
 });
 
-const geistMono = Geist_Mono({
-	variable: "--font-geist-mono",
+const instrumentSerif = Instrument_Serif({
+	variable: "--font-instrument-serif",
+	weight: "400",
 	subsets: ["latin"],
+	display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -73,10 +77,11 @@ export default function RootLayout({
 	children: React.ReactNode;
 }>) {
 	return (
-		<html lang="fr">
-			<body
-				className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-			>
+		<html
+			lang="fr"
+			className={`${instrumentSans.variable} ${instrumentSerif.variable}`}
+		>
+			<body className="antialiased">
 				<Providers>{children}</Providers>
 			</body>
 		</html>

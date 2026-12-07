@@ -7,7 +7,12 @@ export const Liste = ({
   items: string[];
   className?: string;
 }) => (
-  <ul className={clsx("list-disc ml-6 space-y-1.5", className)}>
+  <ul
+    className={clsx(
+      "ml-6 list-disc space-y-1 marker:text-[1.1em] marker:text-accent-strong",
+      className,
+    )}
+  >
     {items.map((b, i) => (
       <li key={i}>{b}</li>
     ))}
